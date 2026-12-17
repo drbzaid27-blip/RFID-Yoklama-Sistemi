@@ -1,0 +1,29 @@
+# Arduino / PlatformIO derleme çıktıları
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+*.o
+*.d
+
+# Yerel veritabanı yedekleri ve kişisel veriler
+db.json
+*.db
+*.backup
+
+# Geçici ve arşiv dosyaları
+*.zip
+*.log
+*.tmp
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Düzenleyici ayarları
+.vscode/
+.idea/
+*.swp
